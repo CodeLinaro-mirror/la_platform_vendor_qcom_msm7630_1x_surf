@@ -18,6 +18,7 @@ debug.sf.hw=1
 debug.sf.nobootanimation=1
 dalvik.vm.heapsize=24m
 ro.dev.dmm=1
+dev.dmm.dpd.trigger_delay=30
 
 #
 # system props for the cne module
